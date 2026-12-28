@@ -1,21 +1,35 @@
 # Align
 
-**align** saves my request word for word, keeps the agent’s plan separate and checks the finished work against my request.
+A skill for **Claude Code** and **Codex** that saves your exact request, keeps the agent’s plan separate and checks the result against your words.
 
-[Download align.zip](https://github.com/adrienbeyk/awesome-skills/raw/refs/heads/main/downloads/align.zip) · [Read the instructions](SKILL.md) · [Adrien Beyk’s AWESOME SKILLS](https://github.com/adrienbeyk/awesome-skills)
+If “speed up search without losing results” becomes “speed up search” in the plan, I still want both parts tested.
 
-## Try it
+**[Download ZIP](https://github.com/adrienbeyk/awesome-skills/raw/refs/heads/main/downloads/align.zip)** · [Read the skill](SKILL.md) · [All six skills](https://github.com/adrienbeyk/awesome-skills)
 
-Unzip the download. Copy the `align` folder into `~/.claude/skills/` for Claude Code or `~/.agents/skills/` for Codex. Open a new session.
+## Install
+
+From your project folder, run this with Node.js 22.20 or newer.
+
+```sh
+npx skills add adrienbeyk/align
+```
+
+Or unzip the download and copy the `align` folder into `~/.claude/skills/` for Claude Code or `~/.agents/skills/` for Codex.
+
+## Try it in a new chat
 
 **Claude Code**
 
-> /align Speed up search. Run the same queries before and after. Show me if any results disappear.
+```text
+/align Speed up search. Show me any files missing from the results.
+```
 
 **Codex**
 
-> $align Speed up search. Run the same queries before and after. Show me if any results disappear.
+```text
+$align Add CSV export. Keep the filters and column order I see on screen.
+```
 
-If the agent puts “make search faster” in its plan, the second half of my request still matters. Check which files disappeared from the results.
+---
 
 [Adrien Beyk](https://adrienbeyk.substack.com/) · [Viventium AI](https://www.viventium.ai/)
